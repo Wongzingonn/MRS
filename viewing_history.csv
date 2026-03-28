@@ -1,0 +1,28 @@
+UserID,MovieID,Rating,WatchDate,Comment
+U001,M001,5.0,2024-02-10,Amazing movie with great action scenes
+U001,M002,4.5,2024-02-15,Mind-bending plot loved it
+U001,M005,4.8,2024-03-01,Visually stunning and emotionally powerful
+U001,M009,4.0,2024-03-10,Classic sci-fi a must watch
+U001,M014,4.2,2024-03-20,Epic world-building
+U002,M003,5.0,2024-03-12,One of the best dramas ever made
+U002,M006,4.9,2024-03-15,A masterpiece of cinema
+U002,M007,4.3,2024-03-20,Unique storytelling style
+U002,M010,4.7,2024-04-01,Heartwarming and inspiring
+U003,M001,4.6,2024-02-20,Great action and story
+U003,M004,4.5,2024-02-25,Spectacular superhero finale
+U003,M008,4.0,2024-03-05,Fun and nostalgic
+U003,M012,4.3,2024-03-15,Sleek action sequences
+U003,M015,4.1,2024-03-25,Epic and intense
+U004,M003,4.8,2024-01-25,Truly unforgettable story
+U004,M013,4.6,2024-02-10,Brilliant social commentary
+U004,M016,4.4,2024-02-20,Twists and turns kept me hooked
+U004,M019,4.0,2024-03-05,Fascinating look at tech culture
+U005,M002,4.9,2024-04-05,Nolan at his finest
+U005,M005,4.7,2024-04-10,A breathtaking journey through space
+U005,M011,4.1,2024-04-15,Beautiful cinematography
+U005,M017,4.5,2024-04-20,Thought-provoking and unique
+U005,M020,3.8,2024-04-25,Confusing but interesting concept
+U006,M004,5.0,2026-03-28,New watch event
+U006,M008,4.0,2026-03-28,New watch event
+U006,M001,5.0,2026-03-28,The darkest superhero movie I've ever seen! Quite a masterpiece from Nolan!
+U006,M005,4.0,2026-03-28,This movie is awesome!!!

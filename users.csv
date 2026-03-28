@@ -1,0 +1,8 @@
+ID,Name,BirthDate,Nation,PaymentMethod,SubscriptionID,SubscriptionDate,SubscriptionType,SubscriptionPlan,SubscriptionDueDate
+U001,Alice Johnson,1995-06-15,USA,Credit Card,SUB001,2024-01-10,Premium,Annual,2025-01-10
+U002,Bob Smith,1988-11-22,UK,PayPal,SUB002,2024-03-05,Basic,Monthly,2024-04-05
+U003,Charlie Lee,2000-02-28,Malaysia,Debit Card,SUB003,2024-02-14,Premium,Monthly,2024-03-14
+U004,Diana Garcia,1992-09-10,Spain,Credit Card,SUB004,2024-01-20,Basic,Annual,2025-01-20
+U005,Ethan Brown,1998-04-03,Australia,PayPal,SUB005,2024-04-01,Premium,Annual,2025-04-01
+U006,Wong Zing Onn,2002-02-12,Malaysia,Debit Card,SUB006,2026-03-28,Basic,Monthly,2026-04-27
+U007,Ng Shu Yong,2005-01-24,Malaysia,Debit Card,SUB007,2026-03-28,Basic,Annual,2027-03-28

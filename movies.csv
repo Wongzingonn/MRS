@@ -1,0 +1,41 @@
+ID,Name,Type,Description,Rating,Duration,ReleaseDate
+M001,The Dark Knight,Action,A superhero battles crime in Gotham City,4.8,152,2008-07-18
+M002,Inception,Sci-Fi,A thief who steals corporate secrets through dream-sharing technology,4.7,148,2010-07-16
+M003,The Shawshank Redemption,Drama,Two imprisoned men bond over a number of years,4.9,142,1994-09-23
+M004,Avengers: Endgame,Action,The Avengers assemble once more to undo the damage caused by Thanos,4.6,181,2019-04-26
+M005,Interstellar,Sci-Fi,A team of explorers travel through a wormhole in space,4.7,169,2014-11-07
+M006,The Godfather,Drama,The aging patriarch of an organized crime dynasty transfers control,4.9,175,1972-03-24
+M007,Pulp Fiction,Drama,The lives of two mob hitmen and other characters intertwine,4.5,154,1994-10-14
+M008,Spider-Man: No Way Home,Action,Spider-Man seeks help from Doctor Strange to restore his secret identity,4.4,148,2021-12-17
+M009,The Matrix,Sci-Fi,A computer hacker learns about the true nature of his reality,4.6,136,1999-03-31
+M010,Forrest Gump,Drama,The presidencies of Kennedy and Johnson through the eyes of Forrest Gump,4.8,142,1994-07-06
+M011,Blade Runner 2049,Sci-Fi,A young blade runner discovers a secret that could plunge society into chaos,4.3,164,2017-10-06
+M012,John Wick,Action,An ex-hitman comes out of retirement to track down the gangsters,4.2,101,2014-10-24
+M013,Parasite,Drama,Greed and class discrimination threaten a newly formed symbiotic relationship,4.6,132,2019-05-30
+M014,Dune,Sci-Fi,A noble family becomes embroiled in a war for control of a desert planet,4.4,155,2021-10-22
+M015,Gladiator,Action,A former Roman general sets out to exact vengeance against the corrupt emperor,4.5,155,2000-05-05
+M016,The Prestige,Drama,Two stage magicians engage in competitive one-upmanship,4.5,130,2006-10-20
+M017,Arrival,Sci-Fi,A linguist works with the military to communicate with alien lifeforms,4.3,116,2016-11-11
+M018,Mad Max: Fury Road,Action,A woman rebels against a tyrannical ruler in a post-apocalyptic wasteland,4.4,120,2015-05-15
+M019,The Social Network,Drama,The founding of Facebook and the resulting lawsuits,4.2,120,2010-10-01
+M020,Tenet,Sci-Fi,A secret agent embarks on a dangerous time-bending mission,3.9,150,2020-08-26
+M021,The Hangover,Comedy,Three buddies wake up after a bachelor party with no memory of the previous night,4.0,100,2009-06-05
+M022,Superbad,Comedy,Two inseparable best friends navigate the last weeks of high school,3.9,113,2007-08-17
+M023,Get Out,Horror,A young man uncovers a disturbing secret when he visits his girlfriends family,4.5,104,2017-02-24
+M024,A Quiet Place,Horror,A family must live in silence to avoid creatures that hunt by sound,4.3,90,2018-04-06
+M025,The Conjuring,Horror,Paranormal investigators help a family terrorized by a dark presence,4.1,112,2013-07-19
+M026,Titanic,Romance,A love story unfolds aboard the ill-fated RMS Titanic,4.7,195,1997-12-19
+M027,The Notebook,Romance,A poor young man falls in love with a rich young woman in the 1940s,4.3,123,2004-06-25
+M028,La La Land,Romance,A jazz musician and an aspiring actress fall in love in Los Angeles,4.4,128,2016-12-09
+M029,Se7en,Thriller,Two detectives hunt a serial killer who uses the seven deadly sins as motives,4.6,127,1995-09-22
+M030,Gone Girl,Thriller,A mans wife disappears and he becomes the prime suspect,4.3,149,2014-10-03
+M031,Shutter Island,Thriller,A US Marshal investigates a psychiatric facility on a remote island,4.4,138,2010-02-19
+M032,The Grand Budapest Hotel,Comedy,A concierge teams up with a lobby boy to prove his innocence,4.2,99,2014-03-28
+M033,Knives Out,Comedy,A detective investigates the death of the patriarch of an eccentric family,4.1,130,2019-11-27
+M034,Hereditary,Horror,A family unravels cryptic and terrifying secrets after their grandmother dies,4.0,127,2018-06-08
+M035,Pride and Prejudice,Romance,A spirited young woman meets the proud Mr Darcy in 19th century England,4.4,129,2005-11-11
+M036,The Silence of the Lambs,Thriller,An FBI trainee seeks the help of an imprisoned cannibal to catch a killer,4.7,118,1991-02-14
+M037,Zodiac,Thriller,A cartoonist becomes obsessed with tracking down the Zodiac killer,4.1,157,2007-03-02
+M038,Bridesmaids,Comedy,A maid of honor whose life is falling apart competes with a new friend,3.8,125,2011-05-13
+M039,It,Horror,A group of children face an evil clown that preys on their deepest fears,4.0,135,2017-09-08
+M040,About Time,Romance,A young man discovers he can travel in time and uses it to find love,4.2,123,2013-11-01
